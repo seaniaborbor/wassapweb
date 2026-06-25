@@ -1,0 +1,190 @@
+<?php
+
+namespace Config;
+
+use CodeIgniter\Config\Filters as BaseFilters;
+use CodeIgniter\Filters\Cors;
+use CodeIgniter\Filters\CSRF;
+use CodeIgniter\Filters\DebugToolbar;
+use CodeIgniter\Filters\ForceHTTPS;
+use CodeIgniter\Filters\Honeypot;
+use CodeIgniter\Filters\InvalidChars;
+use CodeIgniter\Filters\PageCache;
+use CodeIgniter\Filters\PerformanceMetrics;
+use CodeIgniter\Filters\SecureHeaders;
+
+class Filters extends BaseFilters
+{
+    /**
+     * Configures aliases for Filter classes to
+     * make reading things nicer and simpler.
+     *
+     * @var array<string, class-string|list<class-string>>
+     *
+     * [filter_name => classname]
+     * or [filter_name => [classname1, classname2, ...]]
+     */
+    public array $aliases = [
+        'csrf'          => CSRF::class,
+        'toolbar'       => DebugToolbar::class,
+        'honeypot'      => Honeypot::class,
+        'invalidchars'  => InvalidChars::class,
+        'secureheaders' => SecureHeaders::class,
+        'cors'          => Cors::class,
+        'forcehttps'    => ForceHTTPS::class,
+        'pagecache'     => PageCache::class,
+        'performance'   => PerformanceMetrics::class,
+        // Custom authentication filters
+        'auth'          => \App\Filters\AuthFilter::class,
+        'role'          => \App\Filters\RoleFilter::class,
+        'permission'    => \App\Filters\PermissionFilter::class,
+    ];
+
+    /**
+     * List of special required filters.
+     *
+     * The filters listed here are special. They are applied before and after
+     * other kinds of filters, and always applied even if a route does not exist.
+     *
+     * Filters set by default provide framework functionality. If removed,
+     * those functions will no longer work.
+     *
+     * @see https://codeigniter.com/user_guide/incoming/filters.html#provided-filters
+     *
+     * @var array{before: list<string>, after: list<string>}
+     */
+    public array $required = [
+        'before' => [
+            'forcehttps', // Force Global Secure Requests
+            'pagecache',  // Web Page Caching
+        ],
+        'after' => [
+            'pagecache',   // Web Page Caching
+            'performance', // Performance Metrics
+            'toolbar',     // Debug Toolbar
+        ],
+    ];
+
+    /**
+     * List of filter aliases that are always
+     * applied before and after every request.
+     *
+     * @var array{
+     *     before: array<string, array{except: list<string>|string}>|list<string>,
+     *     after: array<string, array{except: list<string>|string}>|list<string>
+     * }
+     */
+    public array $globals = [
+        'before' => [
+            // Enable CSRF protection globally but exclude certain routes
+            'csrf' => [
+                'except' => [
+                    'api/*',           // Exclude API routes if any
+                    'webhook/*',       // Exclude webhook routes
+                    'login/authenticate', // Already using CSRF in form
+                    'register/create',    // Already using CSRF in form
+                    'contact/send',       // Already using CSRF in form
+                    'membership/register', // Already using CSRF in form
+                    'donate/submit',      // Already using CSRF in form
+                ]
+            ],
+            // 'honeypot',
+            // 'invalidchars',
+        ],
+        'after' => [
+            // 'honeypot',
+            // 'secureheaders',
+        ],
+    ];
+
+    /**
+     * List of filter aliases that works on a
+     * particular HTTP method (GET, POST, etc.).
+     *
+     * Example:
+     * 'POST' => ['foo', 'bar']
+     *
+     * If you use this, you should disable auto-routing because auto-routing
+     * permits any HTTP method to access a controller. Accessing the controller
+     * with a method you don't expect could bypass the filter.
+     *
+     * @var array<string, list<string>>
+     */
+    public array $methods = [];
+
+    /**
+     * List of filter aliases that should run on any
+     * before or after URI patterns.
+     *
+     * Example:
+     * 'isLoggedIn' => ['before' => ['account/*', 'profiles/*']]
+     *
+     * @var array<string, array<string, list<string>>>
+     */
+    public array $filters = [
+        // Apply auth filter to all admin routes
+        'auth' => [
+            'before' => [
+                'admin/*',
+            ]
+        ],
+        // Apply permission filters to specific admin routes
+        'permission:users.view' => [
+            'before' => [
+                'admin/users',
+                'admin/users/index',
+            ]
+        ],
+        'permission:users.create' => [
+            'before' => [
+                'admin/users/create',
+                'admin/users/store',
+            ]
+        ],
+        'permission:users.edit' => [
+            'before' => [
+                'admin/users/edit/*',
+                'admin/users/update/*',
+            ]
+        ],
+        'permission:users.delete' => [
+            'before' => [
+                'admin/users/delete/*',
+            ]
+        ],
+        'permission:roles.view' => [
+            'before' => [
+                'admin/roles',
+                'admin/roles/index',
+            ]
+        ],
+        'permission:roles.create' => [
+            'before' => [
+                'admin/roles/create',
+                'admin/roles/store',
+            ]
+        ],
+        'permission:roles.edit' => [
+            'before' => [
+                'admin/roles/edit/*',
+                'admin/roles/update/*',
+            ]
+        ],
+        'permission:roles.delete' => [
+            'before' => [
+                'admin/roles/delete/*',
+            ]
+        ],
+        'permission:settings.view' => [
+            'before' => [
+                'admin/settings',
+                'admin/settings/index',
+            ]
+        ],
+        'permission:settings.edit' => [
+            'before' => [
+                'admin/settings/update',
+            ]
+        ],
+    ];
+}

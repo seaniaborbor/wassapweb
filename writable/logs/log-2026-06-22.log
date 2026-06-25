@@ -1,0 +1,339 @@
+DEBUG - 2026-06-22 21:29:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-22 21:29:27 --> CSRF token verified.
+ERROR - 2026-06-22 21:29:27 --> Post update failed: Failed to update post.
+DEBUG - 2026-06-22 21:29:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 21:34:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-22 21:34:00 --> CSRF token verified.
+DEBUG - 2026-06-22 21:34:00 --> === POST UPDATE START ===
+DEBUG - 2026-06-22 21:34:00 --> Post ID: 1
+DEBUG - 2026-06-22 21:34:00 --> POST data: Array
+(
+    [_method] => PUT
+    [title] => test post for testing jjjjjj
+    [slug] => test-post-for-testing
+    [content] => this is a test If left empty, slug will be auto-generated from the title.If left empty, slug will be auto-generated from the title.If left empty, slug will be auto-generated from the title.If left empty, slug will be auto-generated from the title.If left empty, slug will be auto-generated from the title.If left empty, slug will be auto-generated from the title.If left empty, slug will be auto-generated from the title.If left empty, slug will be auto-generated from the title.If left empty, slug will be auto-generated from the title.If left empty, slug will be auto-generated from the title.If left empty, slug will be auto-generated from the title.
+    [excerpt] => If left empty, slug will be auto-generated from the title.
+    [meta_title] => If left empty, slug will be auto-generated from the title.
+    [meta_description] => If left empty, slug will be auto-generated from the title.
+    [meta_keywords] => test, another, men, and something
+    [category_id] => 1
+    [tags] => Array
+        (
+            [0] => 
+        )
+
+    [status] => published
+)
+
+DEBUG - 2026-06-22 21:34:00 --> FILES data: Array
+(
+    [featured_image] => CodeIgniter\HTTP\Files\UploadedFile Object
+        (
+            [size:protected] => 0
+            [originalMimeType:protected] => 
+            [path:protected] => 
+            [clientPath:protected] => 
+            [originalName:protected] => 
+            [name:protected] => 
+            [error:protected] => 4
+            [hasMoved:protected] => 
+            [pathName:SplFileInfo:private] => 
+            [fileName:SplFileInfo:private] => 
+        )
+
+)
+
+DEBUG - 2026-06-22 21:34:00 --> Post data to update: Array
+(
+    [title] => test post for testing jjjjjj
+    [slug] => test-post-for-testing
+    [content] => this is a test If left empty, slug will be auto-generated from the title.If left empty, slug will be auto-generated from the title.If left empty, slug will be auto-generated from the title.If left empty, slug will be auto-generated from the title.If left empty, slug will be auto-generated from the title.If left empty, slug will be auto-generated from the title.If left empty, slug will be auto-generated from the title.If left empty, slug will be auto-generated from the title.If left empty, slug will be auto-generated from the title.If left empty, slug will be auto-generated from the title.If left empty, slug will be auto-generated from the title.
+    [excerpt] => If left empty, slug will be auto-generated from the title.
+    [category_id] => 1
+    [status] => published
+    [meta_title] => If left empty, slug will be auto-generated from the title.
+    [meta_description] => If left empty, slug will be auto-generated from the title.
+    [meta_keywords] => test, another, men, and something
+)
+
+DEBUG - 2026-06-22 21:34:00 --> Update result: false
+ERROR - 2026-06-22 21:34:00 --> Model update failed. Errors: Array
+(
+    [slug] => This slug already exists. Please use a different one.
+)
+
+ERROR - 2026-06-22 21:34:00 --> Post update exception: Failed to update post: Array
+(
+    [slug] => This slug already exists. Please use a different one.
+)
+
+ERROR - 2026-06-22 21:34:00 --> Exception trace: #0 C:\Users\weedkeystroke\Desktop\orgcms\system\CodeIgniter.php(974): App\Controllers\Admin\Posts->update('1')
+#1 C:\Users\weedkeystroke\Desktop\orgcms\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Posts))
+#2 C:\Users\weedkeystroke\Desktop\orgcms\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\Users\weedkeystroke\Desktop\orgcms\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#4 C:\Users\weedkeystroke\Desktop\orgcms\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#5 C:\Users\weedkeystroke\Desktop\orgcms\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#6 C:\Users\weedkeystroke\Desktop\orgcms\system\rewrite.php(44): require_once('C:\\Users\\weedke...')
+#7 {main}
+DEBUG - 2026-06-22 21:34:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 21:36:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-22 21:36:35 --> CSRF token verified.
+CRITICAL - 2026-06-22 21:36:35 --> ValueError: strpos(): Argument #3 ($offset) must be contained in argument #1 ($haystack)
+[Method: PUT, Route: admin/posts/update/1]
+in SYSTEMPATH\Validation\Validation.php on line 988.
+ 1 SYSTEMPATH\Validation\Validation.php(988): strpos('permit_empty|min_length[3]|max_length[255]]', '|', 44)
+ 2 SYSTEMPATH\Validation\Validation.php(619): CodeIgniter\Validation\Validation->splitRules([...])
+ 3 SYSTEMPATH\Controller.php(180): CodeIgniter\Validation\Validation->setRules([...], [])
+ 4 SYSTEMPATH\Controller.php(134): CodeIgniter\Controller->setValidator([...], [])
+ 5 APPPATH\Controllers\Admin\Posts.php(220): CodeIgniter\Controller->validate([...])
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Admin\Posts->update('1')
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Posts))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\weedkeystroke\\Desktop\\orgcms\\public\\index.php')
+DEBUG - 2026-06-22 21:37:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 21:37:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 21:37:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-22 21:37:16 --> CSRF token verified.
+ERROR - 2026-06-22 21:37:16 --> Post update failed: Failed to update post.
+DEBUG - 2026-06-22 21:37:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 21:38:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-22 21:38:28 --> CSRF token verified.
+ERROR - 2026-06-22 21:38:28 --> Post update failed: Failed to update post.
+DEBUG - 2026-06-22 21:38:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 21:39:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-22 21:39:41 --> CSRF token verified.
+DEBUG - 2026-06-22 21:39:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 21:39:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-06-22 21:39:58 --> ErrorException: Undefined variable $loop
+[Method: GET, Route: /]
+in APPPATH\Views\public\home\index.php on line 564.
+ 1 APPPATH\Views\public\home\index.php(564): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $loop', 'C:\\Users\\weedkeystroke\\Desktop\\orgcms\\app\\Views\\public\\home\\index.php', 564)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\Users\\weedkeystroke\\Desktop\\orgcms\\app\\Views\\public\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('public/home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(223): view('public/home/index', [...])
+ 6 APPPATH\Controllers\Public\Home.php(86): App\Controllers\BaseController->renderPublicView('public/home/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Public\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Public\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\weedkeystroke\\Desktop\\orgcms\\public\\index.php')
+DEBUG - 2026-06-22 21:40:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-06-22 21:40:10 --> ErrorException: Undefined variable $loop
+[Method: GET, Route: /]
+in APPPATH\Views\public\home\index.php on line 564.
+ 1 APPPATH\Views\public\home\index.php(564): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $loop', 'C:\\Users\\weedkeystroke\\Desktop\\orgcms\\app\\Views\\public\\home\\index.php', 564)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\Users\\weedkeystroke\\Desktop\\orgcms\\app\\Views\\public\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('public/home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(223): view('public/home/index', [...])
+ 6 APPPATH\Controllers\Public\Home.php(86): App\Controllers\BaseController->renderPublicView('public/home/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Public\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Public\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\weedkeystroke\\Desktop\\orgcms\\public\\index.php')
+DEBUG - 2026-06-22 21:40:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-06-22 21:40:29 --> ErrorException: Undefined array key "author_name"
+[Method: GET, Route: news]
+in APPPATH\Views\public\news\index.php on line 496.
+ 1 APPPATH\Views\public\news\index.php(496): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "author_name"', 'C:\\Users\\weedkeystroke\\Desktop\\orgcms\\app\\Views\\public\\news\\index.php', 496)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\Users\\weedkeystroke\\Desktop\\orgcms\\app\\Views\\public\\news\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('public/news/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(223): view('public/news/index', [...])
+ 6 APPPATH\Controllers\Public\News.php(104): App\Controllers\BaseController->renderPublicView('public/news/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Public\News->index()
+ 8 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Public\News))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\weedkeystroke\\Desktop\\orgcms\\public\\index.php')
+DEBUG - 2026-06-22 21:41:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 21:41:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-06-22 21:41:10 --> ErrorException: Undefined variable $loop
+[Method: GET, Route: /]
+in APPPATH\Views\public\home\index.php on line 564.
+ 1 APPPATH\Views\public\home\index.php(564): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $loop', 'C:\\Users\\weedkeystroke\\Desktop\\orgcms\\app\\Views\\public\\home\\index.php', 564)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\Users\\weedkeystroke\\Desktop\\orgcms\\app\\Views\\public\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('public/home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(223): view('public/home/index', [...])
+ 6 APPPATH\Controllers\Public\Home.php(86): App\Controllers\BaseController->renderPublicView('public/home/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Public\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Public\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\weedkeystroke\\Desktop\\orgcms\\public\\index.php')
+DEBUG - 2026-06-22 22:12:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 22:12:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 22:12:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 22:13:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 22:13:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 22:13:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 22:13:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 22:14:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 22:14:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 22:16:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-22 22:16:06 --> CSRF token verified.
+DEBUG - 2026-06-22 22:16:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 22:16:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 22:17:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 22:18:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-22 22:18:16 --> CSRF token verified.
+DEBUG - 2026-06-22 22:18:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 22:18:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 22:19:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 22:19:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 22:20:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-22 22:20:22 --> CSRF token verified.
+DEBUG - 2026-06-22 22:22:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 22:22:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 22:22:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 22:22:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 22:22:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 22:47:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-06-22 22:47:50 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/carousel/edit.php"
+[Method: GET, Route: admin/carousel/edit/1]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/carousel/edit.php')
+ 2 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('admin/carousel/edit', [], true)
+ 3 APPPATH\Controllers\BaseController.php(207): view('admin/carousel/edit', [...])
+ 4 APPPATH\Controllers\Admin\Carousel.php(130): App\Controllers\BaseController->renderAdminView('admin/carousel/edit', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Admin\Carousel->edit('1')
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Carousel))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\weedkeystroke\\Desktop\\orgcms\\public\\index.php')
+DEBUG - 2026-06-22 22:49:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 22:50:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-22 22:50:37 --> CSRF token verified.
+DEBUG - 2026-06-22 22:50:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 22:50:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 22:52:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 22:52:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-22 22:52:44 --> CSRF token verified.
+DEBUG - 2026-06-22 22:52:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 22:52:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 22:55:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 22:55:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-22 22:55:39 --> CSRF token verified.
+DEBUG - 2026-06-22 22:55:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 22:55:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:00:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:01:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-22 23:01:08 --> CSRF token verified.
+DEBUG - 2026-06-22 23:01:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:01:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:07:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:08:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:08:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:09:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:10:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-22 23:10:09 --> CSRF token verified.
+DEBUG - 2026-06-22 23:10:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:10:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:16:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-06-22 23:16:37 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/team/edit.php"
+[Method: GET, Route: admin/team/edit/1]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/team/edit.php')
+ 2 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('admin/team/edit', [], true)
+ 3 APPPATH\Controllers\BaseController.php(207): view('admin/team/edit', [...])
+ 4 APPPATH\Controllers\Admin\Team.php(128): App\Controllers\BaseController->renderAdminView('admin/team/edit', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Admin\Team->edit('1')
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Team))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\weedkeystroke\\Desktop\\orgcms\\public\\index.php')
+DEBUG - 2026-06-22 23:18:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:18:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:18:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:19:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-22 23:19:22 --> CSRF token verified.
+DEBUG - 2026-06-22 23:19:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:19:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:20:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:21:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-22 23:21:13 --> CSRF token verified.
+DEBUG - 2026-06-22 23:21:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:21:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:22:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:24:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-22 23:24:04 --> CSRF token verified.
+DEBUG - 2026-06-22 23:24:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:24:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:24:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:26:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-22 23:26:16 --> CSRF token verified.
+DEBUG - 2026-06-22 23:26:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:26:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:27:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-22 23:27:20 --> CSRF token verified.
+DEBUG - 2026-06-22 23:27:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:27:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:28:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:29:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-22 23:29:46 --> CSRF token verified.
+DEBUG - 2026-06-22 23:29:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:29:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:30:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:31:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:31:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:31:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:31:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-22 23:31:37 --> CSRF token verified.
+DEBUG - 2026-06-22 23:31:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:31:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:32:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-22 23:32:11 --> CSRF token verified.
+DEBUG - 2026-06-22 23:32:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:32:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:33:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:34:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-22 23:34:13 --> CSRF token verified.
+DEBUG - 2026-06-22 23:34:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:34:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:34:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:35:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:35:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-06-22 23:35:40 --> CSRF token verified.
+DEBUG - 2026-06-22 23:35:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:35:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:36:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:37:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:38:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:38:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:38:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:38:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 23:38:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-06-22 23:38:57 --> ErrorException: Undefined array key "author_name"
+[Method: GET, Route: news]
+in APPPATH\Views\public\news\index.php on line 496.
+ 1 APPPATH\Views\public\news\index.php(496): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "author_name"', 'C:\\Users\\weedkeystroke\\Desktop\\orgcms\\app\\Views\\public\\news\\index.php', 496)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\Users\\weedkeystroke\\Desktop\\orgcms\\app\\Views\\public\\news\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('public/news/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(223): view('public/news/index', [...])
+ 6 APPPATH\Controllers\Public\News.php(104): App\Controllers\BaseController->renderPublicView('public/news/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Public\News->index()
+ 8 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Public\News))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\weedkeystroke\\Desktop\\orgcms\\public\\index.php')

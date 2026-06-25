@@ -1,0 +1,1 @@
+__ci_last_regenerate|i:1782210131;csrf_token|s:32:"6b7ba513abd76ac5fc85cec95d29e740";_ci_previous_url|s:46:"http://localhost:8080/index.php/admin/settings";userId|s:1:"1";userEmail|s:17:"admin@example.com";userName|s:11:"Super Admin";userFirstName|s:5:"Super";userLastName|s:5:"Admin";userProfileImage|N;userRoles|a:1:{i:0;s:11:"Super Admin";}isLoggedIn|b:1;__ci_vars|a:0:{}

@@ -1,0 +1,1 @@
+__ci_last_regenerate|i:1782220330;csrf_token|s:32:"3b57b5784c16db9cb99bb8a6dfac710b";redirect_after_login|s:47:"http://localhost:8080/index.php/admin/dashboard";error|s:33:"Please login to access this page.";__ci_vars|a:1:{s:5:"error";s:3:"old";}_ci_previous_url|s:37:"http://localhost:8080/index.php/login";

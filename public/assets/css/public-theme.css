@@ -1,0 +1,596 @@
+/* ============================================
+   CONTACT PAGE - FIXED LAYOUT
+============================================ */
+
+/* Contact Section */
+.contact-section {
+    padding: 60px 0 80px;
+    background: var(--cream);
+    min-height: 100vh;
+}
+
+/* Contact Info Cards */
+.contact-info-card {
+    background: white;
+    border: 1px solid #ded7c9;
+    padding: 25px;
+    text-align: center;
+    transition: all 0.3s ease;
+    margin-bottom: 15px;
+}
+.contact-info-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+}
+.contact-info-card .info-icon {
+    font-size: 2.5rem;
+    color: var(--gold);
+    margin-bottom: 10px;
+    display: block;
+}
+.contact-info-card h5 {
+    font-family: var(--font-heading);
+    color: var(--navy);
+    font-weight: 600;
+}
+.contact-info-card p {
+    color: var(--earth);
+    margin: 0;
+    line-height: 1.6;
+}
+.contact-info-card .info-ornament {
+    color: var(--gold);
+    font-size: 0.6rem;
+    letter-spacing: 4px;
+    display: block;
+    margin: 8px 0;
+}
+
+/* Office Hours */
+.office-hours {
+    background: white;
+    border: 1px solid #ded7c9;
+    padding: 25px;
+    margin-top: 15px;
+}
+.office-hours h5 {
+    font-family: var(--font-heading);
+    color: var(--navy);
+    font-weight: 600;
+}
+.office-hours .hours-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #f0ece4;
+}
+.office-hours .hours-row:last-child {
+    border-bottom: none;
+}
+.office-hours .hours-row .day {
+    color: var(--earth);
+}
+.office-hours .hours-row .time {
+    color: var(--navy);
+    font-weight: 500;
+}
+
+/* Social Connect */
+.social-connect {
+    background: white;
+    border: 1px solid #ded7c9;
+    padding: 25px;
+    margin-top: 15px;
+    text-align: center;
+}
+.social-connect h5 {
+    font-family: var(--font-heading);
+    color: var(--navy);
+    font-weight: 600;
+}
+.social-connect .social-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+.social-connect .social-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    border: 1px solid #ded7c9;
+    color: var(--earth);
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    border-radius: 50%;
+}
+.social-connect .social-links a:hover {
+    transform: translateY(-3px);
+}
+.social-connect .social-links a.facebook:hover { background: #1877f2; color: white; border-color: #1877f2; }
+.social-connect .social-links a.twitter:hover { background: #000; color: white; border-color: #000; }
+.social-connect .social-links a.instagram:hover { background: #e4405f; color: white; border-color: #e4405f; }
+.social-connect .social-links a.linkedin:hover { background: #0a66c2; color: white; border-color: #0a66c2; }
+.social-connect .social-links a.youtube:hover { background: #ff0000; color: white; border-color: #ff0000; }
+
+/* Contact Form */
+.contact-form-wrapper {
+    background: white;
+    border: 1px solid #ded7c9;
+    padding: 40px;
+    height: 100%;
+}
+.contact-form-wrapper .form-title {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 5px;
+}
+.contact-form-wrapper .form-subtitle {
+    color: var(--earth);
+    margin-bottom: 25px;
+}
+.contact-form-wrapper .form-control {
+    border-radius: 0;
+    border: 1px solid #ded7c9;
+    padding: 12px 15px;
+    font-family: var(--font-body);
+}
+.contact-form-wrapper .form-control:focus {
+    border-color: var(--gold);
+    box-shadow: none;
+}
+.contact-form-wrapper .form-control.is-invalid {
+    border-color: var(--burgundy);
+}
+.contact-form-wrapper .invalid-feedback {
+    color: var(--burgundy);
+    font-family: var(--font-caption);
+    font-size: 0.8rem;
+}
+.contact-form-wrapper .btn-submit {
+    background: var(--navy);
+    color: white;
+    border: none;
+    padding: 14px 40px;
+    font-family: var(--font-caption);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+    border-radius: 0;
+    cursor: pointer;
+    width: 100%;
+}
+.contact-form-wrapper .btn-submit:hover {
+    background: var(--gold);
+    color: var(--navy);
+    transform: translateY(-2px);
+}
+
+/* Map */
+.map-container {
+    margin-top: 40px;
+    border: 1px solid #ded7c9;
+    overflow: hidden;
+    clear: both;
+}
+.map-container iframe {
+    width: 100%;
+    height: 350px;
+    border: none;
+    display: block;
+}
+
+/* Alerts */
+.alert-success {
+    background: rgba(47, 93, 80, 0.1);
+    border: 1px solid var(--forest);
+    color: var(--forest);
+    border-radius: 0;
+    padding: 15px 20px;
+}
+.alert-danger {
+    background: rgba(106, 46, 46, 0.1);
+    border: 1px solid var(--burgundy);
+    color: var(--burgundy);
+    border-radius: 0;
+    padding: 15px 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .contact-form-wrapper {
+        padding: 20px;
+        margin-top: 30px;
+    }
+    .contact-form-wrapper .form-title {
+        font-size: 1.4rem;
+    }
+    .map-container iframe {
+        height: 250px;
+    }
+    .contact-hero h1 {
+        font-size: 2rem;
+    }
+    .contact-section {
+        padding: 40px 0 60px;
+    }
+}
+
+@media (max-width: 992px) {
+    .contact-info-card {
+        margin-bottom: 15px;
+    }
+    .office-hours {
+        margin-top: 15px;
+    }
+    .social-connect {
+        margin-top: 15px;
+    }
+}
+
+/* ============================================
+   TEAM CAROUSEL - EQUAL HEIGHT CARDS
+============================================ */
+
+.team-carousel-section {
+    padding: 80px 0;
+    background: var(--paper);
+}
+
+.team-owl-carousel {
+    margin: 0 -10px;
+}
+
+.team-owl-carousel .owl-stage-outer {
+    padding: 10px 0 30px;
+}
+
+.team-owl-carousel .owl-stage {
+    display: flex;
+    align-items: stretch;
+}
+
+.team-owl-carousel .owl-item {
+    display: flex;
+    height: auto !important;
+}
+
+/* Team Member Card - Equal Height */
+.team-member-card {
+    background: white;
+    border: 1px solid #ded7c9;
+    padding: 25px 20px 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+    margin: 5px 10px;
+    height: 100%;
+    width: 100%;
+    border-radius: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.team-member-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+}
+
+/* Profile Image - Perfectly Round */
+.team-member-card .team-photo {
+    width: 130px;
+    height: 130px;
+    border-radius: 50% !important;
+    object-fit: cover;
+    margin: 0 auto 15px;
+    border: 3px solid var(--gold);
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+    display: block;
+}
+
+.team-member-card:hover .team-photo {
+    border-color: var(--navy);
+    transform: scale(1.02);
+}
+
+.team-member-card .team-photo-placeholder {
+    width: 130px;
+    height: 130px;
+    border-radius: 50% !important;
+    background: var(--parchment);
+    margin: 0 auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3.5rem;
+    color: var(--gold);
+    border: 3px solid var(--gold);
+    opacity: 0.4;
+    flex-shrink: 0;
+}
+
+/* Team Member Info - Flex for equal height */
+.team-member-card .team-member-info {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    width: 100%;
+}
+
+.team-member-card h5 {
+    font-family: var(--font-heading);
+    color: var(--navy);
+    font-weight: 600;
+    margin-bottom: 5px;
+    font-size: 1.1rem;
+}
+
+.team-member-card .team-position {
+    font-family: var(--font-caption);
+    color: var(--gold);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* Bio with fixed height for consistency */
+.team-member-card .team-bio {
+    color: var(--earth);
+    font-size: 0.85rem;
+    line-height: 1.6;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    flex: 1;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    min-height: 60px;
+}
+
+/* Social Links */
+.team-member-card .team-social-links {
+    margin-top: auto;
+    padding-top: 8px;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.team-member-card .team-social-links a {
+    color: var(--earth);
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #ded7c9;
+    border-radius: 50% !important;
+    text-decoration: none;
+}
+
+.team-member-card .team-social-links a:hover {
+    color: var(--gold);
+    border-color: var(--gold);
+    transform: translateY(-2px);
+}
+
+/* Read More Button */
+.team-member-card .team-readmore {
+    font-family: var(--font-caption);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--navy);
+    text-decoration: none;
+    border-bottom: 2px solid var(--gold);
+    padding-bottom: 2px;
+    display: inline-block;
+    margin-top: 12px;
+    transition: all 0.3s ease;
+}
+
+.team-member-card .team-readmore:hover {
+    color: var(--gold);
+    border-bottom-color: var(--navy);
+}
+
+/* Owl Carousel Navigation */
+.team-owl-carousel .owl-nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.team-owl-carousel .owl-nav button {
+    width: 45px;
+    height: 45px;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    background: var(--navy) !important;
+    color: white !important;
+    border-radius: 50% !important;
+    font-size: 1.5rem !important;
+    transition: all 0.3s ease !important;
+    border: 2px solid var(--navy) !important;
+}
+
+.team-owl-carousel .owl-nav button:hover {
+    background: var(--gold) !important;
+    border-color: var(--gold) !important;
+    color: var(--navy) !important;
+    transform: scale(1.1);
+}
+
+.team-owl-carousel .owl-nav button i {
+    font-size: 1.2rem;
+    line-height: 1;
+}
+
+/* Owl Carousel Dots */
+.team-owl-carousel .owl-dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.team-owl-carousel .owl-dots .owl-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50% !important;
+    background: #d8cdbd;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.team-owl-carousel .owl-dots .owl-dot.active {
+    background: var(--gold);
+    border-color: var(--gold);
+    transform: scale(1.2);
+}
+
+.team-owl-carousel .owl-dots .owl-dot:hover {
+    background: var(--gold);
+    opacity: 0.7;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .team-owl-carousel .owl-nav button {
+        width: 38px;
+        height: 38px;
+        font-size: 1.2rem !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .team-member-card .team-photo {
+        width: 100px;
+        height: 100px;
+    }
+    .team-member-card .team-photo-placeholder {
+        width: 100px;
+        height: 100px;
+        font-size: 2.5rem;
+    }
+    .team-member-card h5 {
+        font-size: 1rem;
+    }
+    .team-member-card .team-bio {
+        min-height: 45px;
+        font-size: 0.8rem;
+    }
+    .team-owl-carousel .owl-nav button {
+        width: 32px;
+        height: 32px;
+        font-size: 1rem !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .team-member-card {
+        padding: 15px;
+    }
+    .team-member-card .team-photo {
+        width: 80px;
+        height: 80px;
+    }
+    .team-member-card .team-photo-placeholder {
+        width: 80px;
+        height: 80px;
+        font-size: 2rem;
+    }
+    .team-member-card .team-bio {
+        min-height: 35px;
+        font-size: 0.75rem;
+    }
+}
+
+/* ============================================
+   TEAM CAROUSEL - HERITAGE DOTS
+============================================ */
+
+.team-owl-carousel .owl-dots {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 30px;
+    padding: 5px 0;
+    position: relative;
+}
+
+/* Decorative line behind dots */
+.team-owl-carousel .owl-dots::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    right: 10%;
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--gold), transparent);
+    opacity: 0.3;
+    transform: translateY(-50%);
+}
+
+.team-owl-carousel .owl-dots .owl-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50% !important;
+    background: transparent;
+    transition: all 0.4s ease;
+    border: 2px solid #d8cdbd;
+    position: relative;
+    cursor: pointer;
+    z-index: 1;
+}
+
+.team-owl-carousel .owl-dots .owl-dot:hover {
+    border-color: var(--gold);
+    transform: scale(1.15);
+}
+
+.team-owl-carousel .owl-dots .owl-dot.active {
+    background: var(--gold);
+    border-color: var(--gold);
+    transform: scale(1.2);
+    box-shadow: 0 0 20px rgba(194, 168, 120, 0.3);
+}
+
+/* Diamond shape dots (heritage style) */
+.team-owl-carousel .owl-dots .owl-dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 2px !important;
+    transform: rotate(45deg);
+    border: 2px solid #d8cdbd;
+    background: transparent;
+    transition: all 0.4s ease;
+}
+
+.team-owl-carousel .owl-dots .owl-dot.active {
+    background: var(--gold);
+    border-color: var(--gold);
+    transform: rotate(45deg) scale(1.2);
+}
+
+.team-owl-carousel .owl-dots .owl-dot:hover {
+    border-color: var(--gold);
+    transform: rotate(45deg) scale(1.1);
+}
